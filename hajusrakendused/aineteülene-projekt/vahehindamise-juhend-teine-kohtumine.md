@@ -32,7 +32,7 @@ Klienti huvitab eelkõige see, milliseid probleeme rakendus lahendab ja millist 
 
 Iga meeskonnaliige peab ise tutvustama ja põhjendama vähemalt üht järgmise kuu arendusettepanekut. Suhtume kriitiliselt sellesse, kui mõni meeskonnaliige hakkab teiste eest nende ettepanekuid selgitama (välja arvatud tema puudumisel).
 
-Uute arendusettepanekute tutvustamisel on slaididest rohkem kasu visanditest, mille põhjal saab kliendiga võimalikke lahendusi arutada.
+Uute arendusettepanekute tutvustamisel on rohkem kasu visanditest, mille põhjal saab kliendiga võimalikke lahendusi arutada.
 
 Tervitustega
 
